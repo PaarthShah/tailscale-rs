@@ -20,10 +20,6 @@ classifiers = [
     "Topic :: System :: Networking",
 ]
 
-dependencies = [
-    "maturin>=1.13.1",
-]
-
 [project.urls]
 Documentation = "https://github.com/tailscale/tailscale-rs/tree/main/ts_python"
 Homepage = "https://github.com/tailscale/tailscale-rs"
